@@ -1,0 +1,21 @@
+{
+  "calls": 1000,
+  "decisions": {
+    "run": 700,
+    "ask": 176,
+    "deny": 124
+  },
+  "unattended_calls_needing_approval": 124,
+  "unattended_left_waiting_with_contract": 0,
+  "baseline_unattended_ask_after_200ms": "timed_out_waiting",
+  "cross_call_replay": {
+    "attempts": 175,
+    "blocked": 175
+  },
+  "arg_tamper": {
+    "attempts": 36,
+    "blocked": 36
+  },
+  "audit_rows": 1211,
+  "elapsed_ms": 9
+}

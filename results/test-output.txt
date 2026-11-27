@@ -1,0 +1,16 @@
+✔ ask -> approval bound to toolCallId and args digest, then runs (1.683279ms)
+✔ NEGATIVE: approval for call A cannot authorize call B (0.265243ms)
+✔ NEGATIVE: args changed after approval request are refused (0.170074ms)
+✔ NEGATIVE: expired approval is refused (0.151803ms)
+✔ NEGATIVE: one approval cannot be replayed (0.14674ms)
+✔ explicit deny carries a reason the model can read (0.60975ms)
+✔ unattended run (schedule/webhook): 'ask' fails closed immediately instead of hanging (0.815845ms)
+✔ policy deny and run outcomes are audited with toolCallId and digest (0.119403ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.296362
